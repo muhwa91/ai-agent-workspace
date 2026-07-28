@@ -15,6 +15,7 @@
 | `qa-tester` | QA | 그 스택의 테스트 도구(Pest/pytest/Vitest 등)·커버리지 |
 | `code-reviewer` | 코드 리뷰 | 품질·컨벤션·게이트, 머지 게이트 |
 | `security-auditor` | 보안 | 취약점 점검, 배포 전 검사 |
+| `web-performance-auditor` | 웹 성능 | Core Web Vitals(LCP·INP·CLS)·로딩·렌더링·네트워크 병목 진단. **웹 앱 전용** — 점검 팬아웃에 자동 포함하지 않는다 |
 
 ## 표준 워크플로우 (새 기능 / 이관 프로젝트)
 
@@ -52,6 +53,7 @@
 - 테스트: "qa-tester로 방금 API 테스트 작성하고 돌려줘"
 - 리뷰: "code-reviewer로 이번 변경 리뷰해줘"
 - 보안: "security-auditor로 로그인 기능 보안 점검해줘"
+- 웹 성능: "성능 점검해줘" / "왜 느려?" → `web-performance-auditor` (chrome-devtools MCP 로 **직접 측정**한다. 측정 자료가 없으면 스코어카드를 `측정 안 함` 으로 비우고 소스 분석만 낸다 — 수치를 지어내지 않는다)
 
 > 큰 기능은 그냥 **"tech-lead한테 맡겨줘"** 하면 알아서 분해 후 위임한다.
 
