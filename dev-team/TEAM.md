@@ -41,7 +41,7 @@
         │
 8. CI(GitHub Actions) 통과 + 사용자 최종 확인 후 머지 (Conventional Commits)
 ```
-> 스택별 도구·CI 는 [../stacks/](../stacks/) 프로파일, 보편 표준은 [../docs/STANDARDS.md](../docs/STANDARDS.md).
+> 스택별 도구·CI 는 `stacks/` 프로파일, 보편 표준은 `docs/STANDARDS.md`(실제 작업공간에 있음 — 이 공개본에는 없음).
 
 ## 사용자(당신)를 위한 호출 치트시트
 보통은 **그냥 결과를 말하면** 자동 오케스트레이션으로 진행된다("회원가입 만들어줘"). 직원을 명시하려면:
